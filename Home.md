@@ -5,26 +5,38 @@ El objetivo de este proyecto es el de crear una forma  de poder sustituir las ca
 El proyecto se
 ## Editor de Texto(Matías Rueda):Utiliza el framework de **DraftJS**
 ### Avances Desarrollados:
--Funciones de cambio de texto:
-   -Negrita
-   -Itálica 
-   -Underline
+Funciones de cambio de texto:
+  
+ -Negrita
+   
+-Itálica 
+  
+ -Underline
 
 ### Tareas Por Realizar
--Funciones de cambio de texto:
-   -cambiar tamaño de las letras
-   -cambiar tamaño fijo del canvas
-   -función para insertar imágenes
+Funciones de cambio de texto:
+   
+-cambiar tamaño de las letras
+   
+-cambiar tamaño fijo del canvas
+   
+-función para insertar imágenes
 
 ## Editor de Archivos y Css(Felipe Román):
 ### Avances Desarrollados:
+
 -estructura Html
+
 -layout Css
+
 -estructura visual del sistema de archivo
+
 -Colores
 
 ### Tareas Por Realizar
+
 -desarrollo Css
+
 -Lector y edición de archivos con electron
 
 ## Aplicación de dibujo(Felipe Maisonnave):
