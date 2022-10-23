@@ -32,12 +32,18 @@ El proyecto se
 Herramientas Disponibles: line,rectangle,elipse,eraser y selection(tambien funciona como resize).
 
 CreateElement(id, x1, y1, x2, y2, type):Dibuja un Objeto y devuelve el elemento.
+
 GetTransformedPointToCanvas(x,y):transforma una ubicación en la pantalla en una ubicación del mouse.
+
 UpdateElement(id, x1, y1, x2, y2, type):Reescribe los datos de un elemento.
+
 CursorPointerResize: cambia el estilo del mouse para notificar que es posible cambiar el tamaño.
+
 ResizeCoordinates: devuelve las coordenadas con el tamaño cambiado dependiendo del punto donde se empieza.
 
 ### Tareas por realizar:
 -Resolver el problema del canvas sobre el editor de texto
+
 -herramienta de dibujo freehand
+
 -Colores
