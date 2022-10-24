@@ -4,7 +4,7 @@ El objetivo de este proyecto es el de crear una forma  de poder sustituir las ca
 # División Del Proyecto
 El proyecto se divide en las 3 principales funcionalidades de la aplicación, separando la responsabilidad de cada área, pero no excluye la ayuda mutua en las distintas areas.
 
-## Editor de Texto(Matías Rueda):Utiliza el framework de **DraftJS**
+## Editor de Texto(Matías Rueda):Utiliza el framework de **[Draft.js](https://draftjs.org/)**
 ### Avances Desarrollados:
 Funciones de cambio de texto:
   
@@ -23,7 +23,7 @@ Funciones de cambio de texto:
    
 -función para insertar imágenes
 
-## Editor de Archivos y Css(Felipe Román):
+## Editor de Archivos y Css(Felipe Román):Utiliza el Framework [Mui React](https://mui.com/material-ui/react-rating/)
 ### Avances Desarrollados:
 
 -estructura Html
@@ -40,7 +40,7 @@ Funciones de cambio de texto:
 
 -Lector y edición de archivos con electron
 
-## Aplicación de dibujo(Felipe Maisonnave):
+## Aplicación de dibujo(Felipe Maisonnave):Utiliza el Framework [Rough.js](https://roughjs.com/)
 ### Documentación:
 Herramientas Disponibles: line,rectangle,elipse,eraser y selection(tambien funciona como resize).
 
