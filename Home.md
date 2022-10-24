@@ -2,7 +2,8 @@
 El objetivo de este proyecto es el de crear una forma  de poder sustituir las carpeta y/o cuaderno físicos de manera virtual, teniendo  todo lo necesario en una aplicación simple y sencilla.
 
 # División Del Proyecto
-El proyecto se
+El proyecto se divide en las 3 principales funcionalidades de la aplicación, separando la responsabilidad de cada área, pero no excluye la ayuda mutua en las distintas areas.
+
 ## Editor de Texto(Matías Rueda):Utiliza el framework de **DraftJS**
 ### Avances Desarrollados:
 Funciones de cambio de texto:
