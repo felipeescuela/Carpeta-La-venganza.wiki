@@ -60,6 +60,8 @@ CursorPointerResize: cambia el estilo del mouse para notificar que es posible ca
 
 ResizeCoordinates: devuelve las coordenadas con el tamaño cambiado dependiendo del punto donde se empieza.
 
+Los HandleMouse: se encargan de dar una funcionalidad especifica a los distintos estados del mouse y actuar de formas distintas dependiendo las herramientas.
+
 ### Tareas por realizar:
 -Resolver el problema del canvas sobre el editor de texto
 
